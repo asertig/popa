@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Stylee.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+</head>
+<body>
+    <div id="menu-overlay"></div>
+    <nav id="side-menu">
+        <div class="menu-header">
+            <span class="menu-title">Меню</span>
+            <button class="menu-close" id="menu-close-btn">&times;</button>
+        </div>
+        <ul class="menu-list">
+            <li><a href="number.html">Номера</a></li>
+            <li><a href="uslugi.html">Услуги</a></li>
+            <li><a href="contacts.html">Контакты</a></li>
+        </ul>
+    </nav>
+    <header>
+        <form action="">
+            <div id="header">
+                <img src="img/menu.png" alt="" id="menu-img">
+                <img src="img/logo.png" alt="" id="logo-img">
+                <button type="button" id="login-btn">ВОЙТИ</button>
+            </div>
+        </form>
+    </header>
+    <main>
+        <section id="section-1">
+            <img src="img/preview.png" alt="" id="sec-1-img">
+            <span class="sec-1-text">Там, где небо встречается с морем</span>
+        </section>
+        <section id="section-2">
+            <span>ДОБРО ПОЖАЛОВАТЬ В AZURE SHORE  </span>
+            <span>Побег на побережье океана,<br>где каждый рассвет приносит<br>новый оттенок синего.</span>
+            <form action="">
+                <div>
+                    <span>Основан на принципах отдыха и обновления</span>
+                    <span>Первая линия, собственный пляж</span>
+                    <button type="button">Подробнее</button>
+                </div>
+                <div>
+                    <span>Там, где Тихий океан шепчет у вашего порога</span>
+                    <span>Экологичная архитектура, органичная в ландшафте</span>
+                    <button type="button">Подробнее</button>
+                </div>
+                <div>
+                    <span>Свежий улов, прибрежные вкусы, ужины на закате</span>
+                    <span>Авторская кухня: продукты с ферм и от местных рыбаков</span>
+                    <button type="button">Подробнее</button>
+                </div>
+            </form>
+        </section>
+        <section id="section-3">
+            <img src="img/number_4.png" alt="" id="sec-3-img">
+            <span>Одно течение, два берега</span>
+            <form action="">
+                <div>
+                    <img src="img/moon.png" alt="" id="moon-img">
+                    <span>Вечерний отдых</span>
+                    <span>Вечер можно начать с ужина на веранде, взять коктейль в баре у бассейна, прогуляться по пляжу при луне, под звуки живой музыки, вечерняя йога у воды.</span>
+                    <button type="button">ПОДРОБНЕЕ</button>
+                </div>
+                <div>
+                    <img src="img/sun.png" alt="" id="sun-img">
+                    <span>Дневная активность</span>
+                    <span>Получите доступ к нашим красивым пляжам и территории на весь день: шезлонги, полотенца, открытые бассейны, водные виды спорта и обед в ресторане «Лазурный бриз».</span>
+                    <button type="button">ПОДРОБНЕЕ</button>
+                </div>
+            </form>
+        </section>
+        <section>
+            <span>НАШИ НОМЕРА</span>
+            <div class="single-item">
+                <div class="slide">
+                    <div class="slide-content">
+                        <h3>Стандартный номер</h3>
+                        <p>Две спальни, детская зона, завтрак</p>
+                        <img src="img/number_1.png" alt="" class="slide-img">
+                        <span class="price">от 8 000 ₽/ночь</span>
+                        <br>
+                        <button class="book-btn">Забронировать</button>
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="slide-content">
+                        <h3>Люкс номер</h3>
+                        <p>Вид на океан, джакузи, терраса</p>
+                        <img src="img/number_2.jpg" alt="" class="slide-img">
+                        <span class="price">от 12 000 ₽/ночь</span>
+                        <br>
+                        <button class="book-btn">Забронировать</button>
+                    </div>
+                </div>
+                <div class="slide">
+                    <div class="slide-content">
+                        <h3>Президентский</h3>
+                        <p>Вид на сад, завтрак включён</p>
+                        <img src="img/number_3.png" alt="" class="slide-img">
+                        <span class="price">от 15 000 ₽/ночь</span>
+                        <br>
+                        <button class="book-btn">Забронировать</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="footer-container">
+            <!-- Колонка 1: Логотип и описание -->
+            <div class="footer-col">
+                <h3 class="footer-logo">AZURE SHORE</h3>
+                <p class="footer-slogan">Побег на побережье океана, где каждый рассвет приносит новый оттенок синего.</p>
+            </div>
+
+            <!-- Колонка 2: Контакты -->
+            <div class="footer-col">
+                <h4>Контакты</h4>
+                <a href="tel:+79999999999" class="footer-link">+7 (999) 999-99-99</a>
+                <a href="mailto:info@azureshore.com" class="footer-link">✉ info@azureshore.com</a>
+                <span class="footer-address">г. Сочи, ул. Морская, 1</span>
+            </div>
+
+            <!-- Колонка 3: Быстрые ссылки -->
+            <div class="footer-col">
+                <h4>Навигация</h4>
+                <a href="index.html" class="footer-link">Главная</a>
+                <a href="number.html" class="footer-link">Номера</a>
+                <a href="uslugi.html" class="footer-link">Услуги</a>
+                <a href="contacts.html" class="footer-link">Контакты</a>
+            </div>
+
+            <!-- Колонка 4: Соцсети и подписка -->
+            <div class="footer-col">
+                <h4>Мы в соцсетях</h4>
+                <div class="social-icons">
+                    <a href="#" class="social-btn">ВК</a>
+                    <a href="#" class="social-btn">TG</a>
+                    <a href="#" class="social-btn">OK</a>
+                </div>
+                <div class="newsletter">
+                    <h4>Подписка на новости</h4>
+                    <form class="subscribe-form">
+                        <input type="email" placeholder="Ваш e-mail" required>
+                        <button type="submit">Подписаться</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <span>&copy; 2026 AZURE SHORE. Все права защищены.</span>
+        </div>
+    </footer>
+    <!-- Модальное окно бронирования -->
+    <div id="booking-modal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h2>Забронировать номер</h2>
+            <form id="booking-form">
+                <label for="guest-name">Ваше имя *</label>
+                <input type="text" id="guest-name" placeholder="Иван Иванов" required>
+
+                <label for="guest-phone">Телефон *</label>
+                <input type="tel" id="guest-phone" placeholder="+7 (999) 999-99-99" required>
+
+                <label for="guest-email">Email</label>
+                <input type="email" id="guest-email" placeholder="ivan@example.com">
+
+                <div class="form-row">
+                    <div>
+                        <label for="check-in">Дата заезда *</label>
+                        <input type="date" id="check-in" required>
+                    </div>
+                    <div>
+                        <label for="check-out">Дата выезда *</label>
+                        <input type="date" id="check-out" required>
+                    </div>
+                </div>
+
+                <label for="guests">Количество гостей</label>
+                <input type="number" id="guests" min="1" max="10" value="2">
+
+                <label for="comment">Комментарий</label>
+                <textarea id="comment" rows="3" placeholder="Особые пожелания..."></textarea>
+
+                <button type="submit" class="submit-btn">Отправить заявку</button>
+            </form>
+        </div>
+    </div>
+    <!-- Модальное окно авторизации -->
+    <div id="auth-modal" class="modal">
+        <div class="modal-content">
+            <span class="modal-close">&times;</span>
+            <h2 id="auth-title">Вход</h2>
+
+            <!-- Форма входа -->
+            <form id="login-form" style="display: block;">
+                <label for="login-email">Email или логин</label>
+                <input type="text" id="login-email" placeholder="example@mail.com" required>
+
+                <label for="login-password">Пароль</label>
+                <input type="password" id="login-password" placeholder="••••••••" required>
+
+                <button type="submit" class="submit-btn">Войти</button>
+            </form>
+
+            <!-- Форма регистрации -->
+            <form id="register-form" style="display: none;">
+                <label for="reg-name">Имя</label>
+                <input type="text" id="reg-name" placeholder="Иван Иванов" required>
+
+                <label for="reg-email">Email</label>
+                <input type="email" id="reg-email" placeholder="ivan@example.com" required>
+
+                <label for="reg-password">Пароль</label>
+                <input type="password" id="reg-password" placeholder="••••••••" required>
+
+                <label for="reg-password-confirm">Подтвердите пароль</label>
+                <input type="password" id="reg-password-confirm" placeholder="••••••••" required>
+
+                <button type="submit" class="submit-btn">Зарегистрироваться</button>
+            </form>
+
+            <!-- Переключатели -->
+            <p style="margin-top: 20px; text-align: center; font-size: 0.95rem;">
+                <span id="switch-to-register" style="cursor: pointer; color: var(--teal-color);">Нет аккаунта? Зарегистрироваться</span>
+                <span id="switch-to-login" style="display: none; cursor: pointer; color: var(--teal-color);">Уже есть аккаунт? Войти</span>
+            </p>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
